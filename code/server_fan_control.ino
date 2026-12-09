@@ -4,7 +4,6 @@
  *
  * Hardware-Konfiguration (Joy-Pi DIP-Schalter):
  * - EIN: A8 (Lüfter), A10 (DS18B20), A12 (RFID), C3 (Encoder DT), C4 (Encoder CLK), C5 (Encoder SW)
- * - AUS: Übrige Schalter auf diesen Kanälen (insb. B12, C12) sowie B9 (LED-Matrix; erfordert Kaltstart).
  */
 
 #include <Wire.h>
