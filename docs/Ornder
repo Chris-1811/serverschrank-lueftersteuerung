@@ -1,0 +1,17 @@
+serverschrank-lueftersteuerung/
+├── README.md                  # Projektbeschreibung (Vorlage unten)
+├── code/
+│   └── lueftersteuerung.ino   # Euer Arduino-Code
+├── docs/                      # Datenblätter der Komponenten (PDFs)
+│   ├── ESP32_Datasheet.pdf
+│   ├── DS18B20_Datasheet.pdf
+│   ├── MFRC522_Datasheet.pdf
+│   ├── SSD1306_OLED_Datasheet.pdf
+│   └── HD44780_LCD_Datasheet.pdf
+├── lib/                       # Verwendete Arduino-Libraries (als Ordner oder .zip)
+│   ├── OneWire/
+│   ├── DallasTemperature/
+│   ├── MFRC522/
+│   ├── hd44780/
+│   ├── Adafruit_GFX/
+│   └── Adafruit_SSD1306/
