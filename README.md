@@ -45,7 +45,6 @@ Das System überwacht kontinuierlich die Temperatur im Serverschrank (Istwert) u
 
 ### Schalterstellungen am Joy-Pi Advanced
 - **EIN:** `A8` (Lüfter), `A10` (DS18B20), `A12` (RFID), `C3` (Encoder DT), `C4` (Encoder CLK), `C5` (Encoder Taster)
-- **AUS:** Alle anderen Schalter auf diesen Kanälen (insbesondere `B12`, `C12` und `B9` LED-Matrix).
 
 ### Pinbelegung (ESP32)
 | Komponente | Joy-Pi Schalter | ESP32 GPIO | Schnittstelle |
