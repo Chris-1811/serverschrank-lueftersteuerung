@@ -11,9 +11,8 @@ Prototyp für ein aktives Temperaturmanagementsystem für einen Serverschrank au
 ---
 
 ## Bild / Video der Schaltung
-> **Hinweis:** Hier Foto oder Link zum Video des aufgebauten Joy-Pi Advanced einfügen.
-![Aufbau der Schaltung](media/FIT61-Krusarbeit_ESP32_Temperatursteuerung_Schaltplan.png)
-![Aufbau auf dem Steckbrett](media/FIT61-Krusarbeit_ESP32_Temperatursteuerung_Steckbrett.png)
+
+
 
 ---
 
@@ -39,8 +38,8 @@ Das System überwacht kontinuierlich die Temperatur im Serverschrank (Istwert) u
 
 ## Schaltplan & Hardware-Konfiguration
 
-> **Hinweis:** Hier euren mit Fritzing (oder einem anderen Tool) erstellten Schaltplan einfügen.
-![Schaltplan](media/schaltplan.png)
+![Aufbau der Schaltung](media/FIT61-Krusarbeit_ESP32_Temperatursteuerung_Schaltplan.png)
+![Aufbau auf dem Steckbrett](media/FIT61-Krusarbeit_ESP32_Temperatursteuerung_Steckbrett.png)
 
 ### Schalterstellungen am Joy-Pi Advanced
 - **EIN:** `A8` (Lüfter), `A10` (DS18B20), `A12` (RFID), `C3` (Encoder DT), `C4` (Encoder CLK), `C5` (Encoder Taster)
