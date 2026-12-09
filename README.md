@@ -41,6 +41,8 @@ Das System überwacht kontinuierlich die Temperatur im Serverschrank (Istwert) u
 ![Aufbau der Schaltung](media/FIT61-Krusarbeit_ESP32_Temperatursteuerung_Schaltplan.png)
 ![Aufbau auf dem Steckbrett](media/FIT61-Krusarbeit_ESP32_Temperatursteuerung_Steckbrett.png)
 
+*(Disclaimer: Die Nummerierten Pins auf dem Schaltplan entsprechen NICHT! denen im Code!)*
+
 ### Schalterstellungen am Joy-Pi Advanced
 - **EIN:** `A8` (Lüfter), `A10` (DS18B20), `A12` (RFID), `C3` (Encoder DT), `C4` (Encoder CLK), `C5` (Encoder Taster)
 - **AUS:** Alle anderen Schalter auf diesen Kanälen (insbesondere `B12`, `C12` und `B9` LED-Matrix).
