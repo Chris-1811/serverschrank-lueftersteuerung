@@ -4,8 +4,7 @@
 Prototyp für ein aktives Temperaturmanagementsystem für einen Serverschrank auf Basis eines **ESP32** und des **Joy-Pi Advanced**.
 
 ## Gruppenmitglieder
-- Christian Eckert
-- Christian Koch
+-  Christian²
 
 ---
 
