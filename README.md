@@ -1,5 +1,4 @@
-# serverschrank-lueftersteuerung
-Serverschrank-Lüftersteuerung mit ESP32 und Joy-Pi Advanced (Antlantec GmbH)
+
 # Serverschrank-Lüftersteuerung (Antlantec GmbH)
 
 Prototyp für ein aktives Temperaturmanagementsystem für einen Serverschrank auf Basis eines **ESP32** und des **Joy-Pi Advanced**.
@@ -12,6 +11,12 @@ Prototyp für ein aktives Temperaturmanagementsystem für einen Serverschrank au
 
 ## Bild / Video der Schaltung
 ![Fertige Schaltung aufgebaut](media/Top_Ansicht.jpg)
+
+![Schematisches Video](media/JoyPi_Schematic_Animation.mp4)
+Schematisches Video
+
+![Live Demonstration](media/Live-Demo_Lueftersteuerung.mp4)
+Live Demonstration der Schaltung auf eine Joy-Pi
 
 ---
 
