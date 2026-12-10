@@ -11,7 +11,7 @@ Prototyp für ein aktives Temperaturmanagementsystem für einen Serverschrank au
 ---
 
 ## Bild / Video der Schaltung
-![Fertige Schaltung aufgebaut](media/top_down.jpg)
+![Fertige Schaltung aufgebaut](media/Top_Ansicht.jpg)
 
 ---
 
