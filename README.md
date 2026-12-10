@@ -12,10 +12,15 @@ Prototyp für ein aktives Temperaturmanagementsystem für einen Serverschrank au
 ## Bild / Video der Schaltung
 ![Fertige Schaltung aufgebaut](media/Top_Ansicht.jpg)
 
-![Schematisches Video](media/JoyPi_Schematic_Animation.mp4)
+
+https://github.com/user-attachments/assets/973a9b3f-4580-4067-9123-20279724bed3
+
 Schematisches Video
 
-![Live Demonstration](media/Live-Demo_Lueftersteuerung.mp4)
+
+https://github.com/user-attachments/assets/0c8168f5-f9db-45fe-aebf-6bf33800aa30
+
+
 Live Demonstration der Schaltung auf eine Joy-Pi
 
 ---
